@@ -13,7 +13,7 @@ for learning and quick revision.
 | 06 | [Hibernate & JPA](06-Hibernate-JPA/) | ORM, mappings, relationships, N+1, caching, transactions | Done |
 | 07 | [SQL](07-SQL/) | Basics to advanced, window functions, query practice | Done |
 | 08 | [Microservices](08-Microservices/) | Patterns, communication, resilience, Spring Cloud | Done |
-| 09 | System Design Basics | HLD building blocks and LLD | In progress |
+| 09 | [System Design Basics](09-System-Design-Basics/) | HLD building blocks and LLD | Done |
 | 10 | System Design Problems | Real-world designs with full solutions | In progress |
 
 ## Running the code
