@@ -16,6 +16,8 @@ jobs:
           distribution: temurin
           java-version: "17"
       - run: bash run-all.sh
+      - name: Check every SQL lesson output is up to date
+        run: python3 07-SQL/run_sql.py
 
   maven-projects:
     name: Build and test Maven projects

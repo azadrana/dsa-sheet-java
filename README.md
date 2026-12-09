@@ -11,7 +11,7 @@ for learning and quick revision.
 | 04 | [Advanced Java](04-Advanced-Java/) | Multithreading, Java 8-21, JVM & GC, design patterns | Done |
 | 05 | [Spring Boot](05-Spring-Boot/) | Basics to advanced, plus a runnable sample REST API | Done |
 | 06 | [Hibernate & JPA](06-Hibernate-JPA/) | ORM, mappings, relationships, N+1, caching, transactions | Done |
-| 07 | SQL | Basics to advanced, window functions, query practice | In progress |
+| 07 | [SQL](07-SQL/) | Basics to advanced, window functions, query practice | Done |
 | 08 | Microservices | Patterns, communication, resilience, Spring Cloud | In progress |
 | 09 | System Design Basics | HLD building blocks and LLD | In progress |
 | 10 | System Design Problems | Real-world designs with full solutions | In progress |
@@ -21,6 +21,8 @@ for learning and quick revision.
 ```bash
 bash run-all.sh                 # compile and run every standalone Java program
 bash run-all.sh 01-DSA-Sheet    # one section
+python 07-SQL/run_sql.py        # verify every SQL lesson's stored output
+cd 05-Spring-Boot/student-api && ./mvnw verify   # any Maven project
 ```
 
-GitHub Actions runs the same check, and builds the Maven projects, on every push and pull request.
+GitHub Actions runs the same checks, the SQL check, and builds the Maven projects, on every push and pull request.
