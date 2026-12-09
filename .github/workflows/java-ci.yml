@@ -26,6 +26,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+          cache: maven
       - name: mvn verify in every folder that has a pom.xml
         run: |
           poms=$(find . -name pom.xml -not -path '*/target/*')
