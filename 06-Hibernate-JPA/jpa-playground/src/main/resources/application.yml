@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:library
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    properties:
+      hibernate:
+        generate_statistics: true     # lets tests COUNT the SQL statements Hibernate runs
+        format_sql: true
+logging:
+  level:
+    org.hibernate.SQL: debug          # print every SQL statement (set to info to silence)
+    org.hibernate.stat: warn
