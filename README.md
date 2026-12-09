@@ -12,7 +12,7 @@ for learning and quick revision.
 | 05 | [Spring Boot](05-Spring-Boot/) | Basics to advanced, plus a runnable sample REST API | Done |
 | 06 | [Hibernate & JPA](06-Hibernate-JPA/) | ORM, mappings, relationships, N+1, caching, transactions | Done |
 | 07 | [SQL](07-SQL/) | Basics to advanced, window functions, query practice | Done |
-| 08 | Microservices | Patterns, communication, resilience, Spring Cloud | In progress |
+| 08 | [Microservices](08-Microservices/) | Patterns, communication, resilience, Spring Cloud | Done |
 | 09 | System Design Basics | HLD building blocks and LLD | In progress |
 | 10 | System Design Problems | Real-world designs with full solutions | In progress |
 
