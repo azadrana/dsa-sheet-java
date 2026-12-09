@@ -1,0 +1,34 @@
+# ---------- Server ----------
+server:
+  port: 8080
+
+spring:
+  application:
+    name: student-api
+  # ---------- Database (H2 in-memory; data is lost on restart) ----------
+  datasource:
+    url: jdbc:h2:mem:studentdb
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true          # browse the DB at http://localhost:8080/h2-console (JDBC URL above)
+  jpa:
+    hibernate:
+      ddl-auto: update       # create/alter tables from entities (use Flyway/Liquibase + "validate" in production)
+    show-sql: true           # print SQL to the console (learning only)
+    open-in-view: false      # don't keep DB sessions open during view rendering (best practice)
+    properties:
+      hibernate:
+        format_sql: true
+
+# ---------- Actuator ----------
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+# ---------- Custom application properties ----------
+app:
+  seed-data: true

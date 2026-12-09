@@ -9,7 +9,7 @@ for learning and quick revision.
 | 02 | [DSA Fundamentals](02-DSA-Fundamentals/) | Complexity, searching & sorting algorithms, data structures from scratch, patterns | Done |
 | 03 | [Core Java](03-Core-Java/) | OOP, strings, collections, exceptions, interview Q&A | Done |
 | 04 | [Advanced Java](04-Advanced-Java/) | Multithreading, Java 8-21, JVM & GC, design patterns | Done |
-| 05 | Spring Boot | Basics to advanced, plus a runnable sample REST API | In progress |
+| 05 | [Spring Boot](05-Spring-Boot/) | Basics to advanced, plus a runnable sample REST API | Done |
 | 06 | Hibernate & JPA | ORM, mappings, relationships, N+1, caching, transactions | In progress |
 | 07 | SQL | Basics to advanced, window functions, query practice | In progress |
 | 08 | Microservices | Patterns, communication, resilience, Spring Cloud | In progress |
