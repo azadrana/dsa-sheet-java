@@ -6,7 +6,7 @@ for learning and quick revision.
 | # | Section | What's inside | Status |
 |---|---------|---------------|--------|
 | 01 | [DSA Sheet](01-DSA-Sheet/) | 375 interview questions solved in Java, topic-wise | Done |
-| 02 | DSA Fundamentals | Complexity, searching & sorting algorithms, data structures from scratch, patterns | In progress |
+| 02 | [DSA Fundamentals](02-DSA-Fundamentals/) | Complexity, searching & sorting algorithms, data structures from scratch, patterns | Done |
 | 03 | Core Java | OOP, strings, collections, exceptions, interview Q&A | In progress |
 | 04 | Advanced Java | Multithreading, Java 8-21, JVM & GC, design patterns | In progress |
 | 05 | Spring Boot | Basics to advanced, plus a runnable sample REST API | In progress |
