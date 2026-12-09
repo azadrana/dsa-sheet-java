@@ -14,7 +14,7 @@ for learning and quick revision.
 | 07 | [SQL](07-SQL/) | Basics to advanced, window functions, query practice | Done |
 | 08 | [Microservices](08-Microservices/) | Patterns, communication, resilience, Spring Cloud | Done |
 | 09 | [System Design Basics](09-System-Design-Basics/) | HLD building blocks and LLD | Done |
-| 10 | System Design Problems | Real-world designs with full solutions | In progress |
+| 10 | [System Design Problems](10-System-Design-Problems/) | Real-world designs with full solutions | Done |
 
 ## Running the code
 
